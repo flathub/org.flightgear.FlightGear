@@ -134,6 +134,9 @@
 	<launchable type="desktop-id">org.flightgear.FlightGear.desktop</launchable>
 	<!-- When updating flightgear, add a new line below (don't remove the older ones) and sort them newest-first -->
 	<releases>
+	<release version="2024.1.8" date="2026-12-14">
+			<url type="details">https://www.flightgear.org/download/releases/2024-1-8/</url>
+		</release>
 	<release version="2024.1.7" date="2026-08-14">
 			<url type="details">https://www.flightgear.org/download/releases/2024-1-7/</url>
 		</release>
