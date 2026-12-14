@@ -51,7 +51,7 @@ modules:
     sources:
       - type: archive
         url: https://gitlab.com/flightgear/openscenegraph/-/archive/release/2024-build/openscenegraph-release-2024-build.tar.bz2
-        sha256: 0a3d0d45168d5d5cd389682d4b7260b72e1f9582a03d03dda1261b6b0dff34f5
+        sha256: 8a32ae3d4448b37ae0263da25663d939f8c20d3bf7ad58f58a1ce4ab146a0e7d
 
   - name: xmu
     sources:
@@ -66,7 +66,7 @@ modules:
   - name: plib
     sources:
       - type: archive
-        url: http://plib.sourceforge.net/dist/plib-1.8.5.tar.gz
+        url: https://plib.sourceforge.net/dist/plib-1.8.5.tar.gz
         sha256: 485b22bf6fdc0da067e34ead5e26f002b76326f6371e2ae006415dea6a380a32
         x-checker-data:
           type: anitya
@@ -121,11 +121,12 @@ modules:
     config-opts:
       - -DCMAKE_BUILD_TYPE=Release
       - -DOpenGL_GL_PREFERENCE=GLVND
+      - -DUSE_OPENALSOFT=ON
       - -DENABLE_TESTS=OFF
     sources:
       - type: archive
-        url: https://gitlab.com/flightgear/simgear/-/archive/2024.1.7/simgear-2024.1.7.tar.bz2
-        sha256: bd9f79bbc781a188fcaad893aba67beb45eaaa4ab92e8b0276b608be3f185e0b
+        url: https://gitlab.com/flightgear/simgear/-/archive/2024.1.8/simgear-2024.1.8.tar.bz2
+        sha256: d8dafbe6986bc7e6eed5dad15e920cea21bde4904af9320fad5a0d8af798c6af
 
   - name: flightgear
     buildsystem: cmake-ninja
@@ -138,8 +139,8 @@ modules:
     builddir: true
     sources:
       - type: archive
-        url: https://gitlab.com/flightgear/flightgear/-/archive/2024.1.7/flightgear-2024.1.7.tar.bz2
-        sha256: af61845fd1a260496200e1c48162a9c75b4e8fbe70a8fa4520f2251dc7ee958b
+        url: https://gitlab.com/flightgear/flightgear/-/archive/2024.1.8/flightgear-2024.1.8.tar.bz2
+        sha256: 1d9bd96ac413fb1c72628ec74fdcbe5115d331168fda7e78500a1847d1554988
       - type: file
         path: org.flightgear.FlightGear.metainfo.xml
       - type: script
